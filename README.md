@@ -52,20 +52,3 @@ This project was created as part of my Data Science learning journey.
 
 ---
 
-## 📊 Concepts Covered
-- Data Redundancy
-- Functional Dependency
-- Primary Key
-- Foreign Key
-- Normal Forms (1NF, 2NF, 3NF)
-- Relational Database Design
-
----
-
-## ▶️ How to Execute
-
-1. Open MySQL Workbench
-2. Create a database:
-   ```sql
-   CREATE DATABASE normalization_db;
-   USE normalization_db;
